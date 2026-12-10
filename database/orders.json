@@ -1,0 +1,56 @@
+{
+  "orders": [
+    {
+      "id": "KH45835112",
+      "table": 3,
+      "items": [
+        {
+          "id": "shahi-paneer",
+          "name": "Shahi Paneer",
+          "price": 259,
+          "qty": 1
+        }
+      ],
+      "total": 259,
+      "paymentMethod": "UPI",
+      "paymentStatus": "PAID_DEMO",
+      "status": "Preparing",
+      "createdAt": "2026-12-10T23:37:15.112Z"
+    },
+    {
+      "id": "KH45414557",
+      "table": 8,
+      "items": [
+        {
+          "id": "shahi-paneer",
+          "name": "Shahi Paneer",
+          "price": 259,
+          "qty": 1
+        }
+      ],
+      "total": 259,
+      "paymentMethod": "UPI",
+      "paymentStatus": "PAID_DEMO",
+      "status": "Completed",
+      "createdAt": "2026-12-10T23:30:14.557Z"
+    },
+    {
+      "id": "KH45394277",
+      "table": 1,
+      "items": [
+        {
+          "id": "paneer-butter-masala",
+          "name": "Paneer Butter Masala",
+          "price": 249,
+          "qty": 1
+        }
+      ],
+      "total": 249,
+      "paymentMethod": "UPI",
+      "paymentStatus": "PAID_DEMO",
+      "status": "Completed",
+      "createdAt": "2026-12-10T23:29:54.277Z"
+    }
+  ],
+  "menu": null
+}
